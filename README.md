@@ -9,17 +9,17 @@ Lets Claude drive [LoadSense](https://loadsense.app), electrical loading and ene
 In Claude Code (v2.1.275 or later):
 
 ```
-/plugin install loadsense --marketplace HenryM-Electrical/loadsense-claude-plugin
+/plugin install loadsense --marketplace LoadSenseApp/loadsense-claude-plugin
 ```
 
 Or in two steps:
 
 ```
-claude plugin marketplace add HenryM-Electrical/loadsense-claude-plugin
+claude plugin marketplace add LoadSenseApp/loadsense-claude-plugin
 claude plugin install loadsense@loadsense
 ```
 
-In claude.ai, download `loadsense.plugin` from the latest [release](https://github.com/HenryM-Electrical/loadsense-claude-plugin/releases) and upload it.
+In claude.ai, download `loadsense.plugin` from the latest [release](https://github.com/LoadSenseApp/loadsense-claude-plugin/releases) and upload it.
 
 ## Requirements
 - A LoadSense account at loadsense.app.
