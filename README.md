@@ -1,4 +1,4 @@
-<p align="center"><img src="logo.png" width="96" alt="LoadSense"></p>
+<p align="center"><img src=".claude-plugin/icon.png" width="96" alt="LoadSense"></p>
 
 # LoadSense for Claude
 
